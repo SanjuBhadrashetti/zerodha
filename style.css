@@ -1,0 +1,18 @@
+.header{
+   display: flex;
+   justify-content: space-between;
+    padding: 20px;
+}
+#logo{
+    width: 200px;
+    height: auto;
+}
+#btn{
+    background-color: skyblue;
+}
+nav a{
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+
+}
